@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thornlight Tactics — Banner of the Verdant Rift</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <div id="brand-mark" aria-hidden="true"></div>
+      <div>
+        <h1>THORNLIGHT TACTICS</h1>
+        <p id="mission-line">Banner of the Verdant Rift</p>
+      </div>
+    </div>
+    <div id="turn-order-wrap">
+      <span id="turn-order-label">TURN ORDER</span>
+      <ol id="turn-order"></ol>
+    </div>
+    <div id="top-stats">
+      <span id="round-chip">ROUND 1</span>
+      <span id="objective-chip">Defeat every foe</span>
+      <button id="btn-sound" type="button" title="Toggle sound (M)">SOUND ON</button>
+      <button id="btn-help" type="button" title="How to play (H)">? HELP</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <section id="board-wrap">
+      <canvas id="board" width="720" height="420" aria-label="Tactics grid. Use arrow keys and Enter, or click a tile."></canvas>
+      <div id="banner" hidden></div>
+      <div id="overlay" hidden></div>
+    </section>
+
+    <aside id="side">
+      <section id="active-card" class="panel"></section>
+      <section id="forecast-card" class="panel"></section>
+      <section id="actions" class="panel">
+        <div class="panel-title">COMMANDS</div>
+        <div id="action-buttons">
+          <button id="btn-attack" type="button">Attack <kbd>A</kbd></button>
+          <button id="btn-ability" type="button">Ability <kbd>Q</kbd></button>
+          <button id="btn-wait" type="button">Wait <kbd>Space</kbd></button>
+          <button id="btn-undo" type="button">Undo move <kbd>U</kbd></button>
+        </div>
+        <p id="hint-line">Click a blue tile to move. Click a red-ringed foe to strike.</p>
+      </section>
+      <section id="log-card" class="panel">
+        <div class="panel-title">BATTLE LOG</div>
+        <ol id="battle-log"></ol>
+      </section>
+      <section id="legend-card" class="panel">
+        <div class="panel-title">TERRAIN</div>
+        <ul id="terrain-legend">
+          <li><i class="sw forest"></i>Forest +2 DEF, -15% to be hit, cost 2</li>
+          <li><i class="sw hill"></i>Hill +1 ATK &amp; range, cost 2</li>
+          <li><i class="sw shrine"></i>Shrine heals 4 at turn start</li>
+          <li><i class="sw water"></i>Water / rock block movement</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer id="modebar">
+    <div id="mode-buttons">
+      <button data-mode="campaign" type="button">CAMPAIGN</button>
+      <button data-mode="skirmish" type="button">SKIRMISH</button>
+      <button data-mode="endless" type="button">ENDLESS WAVES</button>
+    </div>
+    <div id="mission-buttons"></div>
+    <p id="keys-line">Arrows/WASD cursor · Enter confirm · Tab next hero · Q ability · Space wait · Esc cancel</p>
+  </footer>
+</div>
+<script type="module" src="src/game-main.js"></script>
+</body>
+</html>

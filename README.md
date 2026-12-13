@@ -61,6 +61,14 @@ node serve.ts            # http://localhost:8080
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+Source: https://github.com/nexrodestro/thornlight-tactics ·
+Competition: https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600
+
+Screenshots: `1-mire-of-bells-forecast.jpg` (move/attack ranges + forecast),
+`2-throne-of-thorns-cinderfall.jpg` (boss + armed 3×3 ability),
+`3-frostmere-danger-zone.jpg` (danger-zone overlay + intent),
+`4-victory-thornmother-falls.jpg` (campaign victory).
+
 ## Verification
 
 - Headless Chrome (CDP, viewport 1280×480) renders `?shot=1..4` with **0
